@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Throughput on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/throughput/</link>
+    <description>Recent content in Throughput on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Tue, 10 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/throughput/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>요청은 하나씩 오는데 계산은 묶어서 하고 싶다 — asyncio 동적 배칭</title>
+      <link>https://yeomin01.github.io/posts/dynamic-batching-with-asyncio/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/dynamic-batching-with-asyncio/</guid>
+      <description>요청은 따로 도착하지만 모델은 묶어서 돌릴 때 효율이 좋다. 첫 요청이 온 뒤 잠깐만 모아 한 번에 계산하는 동적 배칭을 asyncio 로 직접 만들고, 기다리는 시간이 언제 이득이고 언제 손해인지 가짜 모델로 재 본다.</description>
+    </item>
+  </channel>
+</rss>

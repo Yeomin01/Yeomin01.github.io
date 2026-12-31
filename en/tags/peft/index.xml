@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PEFT on ML Engineering Log</title>
+    <link>https://yeomin01.github.io/en/tags/peft/</link>
+    <description>Recent content in PEFT on ML Engineering Log</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 25 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/en/tags/peft/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fine-Tuning 7B and 10B Models on a Single 16GB GPU — LoRA / QLoRA</title>
+      <link>https://yeomin01.github.io/en/posts/lora-qlora-finetuning/</link>
+      <pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/en/posts/lora-qlora-finetuning/</guid>
+      <description>Training a multi-billion-parameter model in full runs out of GPU memory before anything else. LoRA trains only low-rank matrices, and QLoRA adds 4-bit quantization to shrink the problem. This post covers the core of the two papers and the capacity issue I weighed when choosing the rank.</description>
+    </item>
+  </channel>
+</rss>

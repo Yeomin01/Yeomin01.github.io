@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Data-Selection on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/data-selection/</link>
+    <description>Recent content in Data-Selection on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Thu, 28 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/data-selection/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>대규모 합성 데이터를 선별하는 3단계 파이프라인 — 기법 비교와 설계</title>
+      <link>https://yeomin01.github.io/posts/data-selection-pipeline/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/data-selection-pipeline/</guid>
+      <description>합성 데이터를 대량으로 만들면 중복·노이즈·분포 편향이 따라온다. 데이터 선별 기법(Sorscher, DEITA, Confident Learning 등)을 비교하고, 합성 데이터의 특성에 맞춘 3단계 선별 파이프라인을 설계한다. 아직 검증 전인 설계안이며, 테스트 후 결과를 추가할 예정이다.</description>
+    </item>
+  </channel>
+</rss>

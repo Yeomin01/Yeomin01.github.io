@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Catastrophic-Forgetting on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/catastrophic-forgetting/</link>
+    <description>Recent content in Catastrophic-Forgetting on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Tue, 26 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/catastrophic-forgetting/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LLM 을 이어서 파인튜닝하면 이전 능력이 떨어진다 — Catastrophic Forgetting</title>
+      <link>https://yeomin01.github.io/posts/catastrophic-forgetting-llm/</link>
+      <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/catastrophic-forgetting-llm/</guid>
+      <description>데이터를 나눠 순차적으로 파인튜닝하면 새 task 를 배우는 동안 이전 task 성능이 떨어진다. catastrophic forgetting 이라 부르는 오래된 문제다. 관련 논문과 완화 기법(EWC, rehearsal)을 정리한다.</description>
+    </item>
+  </channel>
+</rss>

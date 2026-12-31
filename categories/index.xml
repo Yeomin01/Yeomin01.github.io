@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Categories on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/categories/</link>
+    <description>Recent content in Categories on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Tue, 10 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ML</title>
+      <link>https://yeomin01.github.io/categories/ml/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/categories/ml/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MLOps</title>
+      <link>https://yeomin01.github.io/categories/mlops/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/categories/mlops/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Systems</title>
+      <link>https://yeomin01.github.io/categories/systems/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/categories/systems/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>시스템</title>
+      <link>https://yeomin01.github.io/categories/%EC%8B%9C%EC%8A%A4%ED%85%9C/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/categories/%EC%8B%9C%EC%8A%A4%ED%85%9C/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>학습 이론</title>
+      <link>https://yeomin01.github.io/categories/%ED%95%99%EC%8A%B5-%EC%9D%B4%EB%A1%A0/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/categories/%ED%95%99%EC%8A%B5-%EC%9D%B4%EB%A1%A0/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>논문</title>
+      <link>https://yeomin01.github.io/categories/%EB%85%BC%EB%AC%B8/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/categories/%EB%85%BC%EB%AC%B8/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>파인튜닝</title>
+      <link>https://yeomin01.github.io/categories/%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/categories/%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>엔지니어링</title>
+      <link>https://yeomin01.github.io/categories/%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81/</link>
+      <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/categories/%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>데이터</title>
+      <link>https://yeomin01.github.io/categories/%EB%8D%B0%EC%9D%B4%ED%84%B0/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/categories/%EB%8D%B0%EC%9D%B4%ED%84%B0/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

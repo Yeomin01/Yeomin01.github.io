@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Instruction-Tuning on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/instruction-tuning/</link>
+    <description>Recent content in Instruction-Tuning on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Wed, 27 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/instruction-tuning/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>지시문으로 학습시키면 안 배운 일도 한다 — Instruction Tuning</title>
+      <link>https://yeomin01.github.io/posts/instruction-tuning/</link>
+      <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/instruction-tuning/</guid>
+      <description>라벨만 있는 데이터로 지도학습하는 대신, &amp;lsquo;무엇을 하라&amp;rsquo;는 지시문 형태로 학습시키면 학습하지 않은 task 에도 일반화한다. instruction tuning 의 배경 논문(FLAN, InstructGPT)과, 같은 데이터를 어떤 형식으로 학습시킬지에 대한 선택을 정리한다.</description>
+    </item>
+  </channel>
+</rss>

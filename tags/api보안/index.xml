@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>API보안 on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/api%EB%B3%B4%EC%95%88/</link>
+    <description>Recent content in API보안 on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Wed, 09 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/api%EB%B3%B4%EC%95%88/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>서명이 맞는데도 거절해야 할 때 — 논스</title>
+      <link>https://yeomin01.github.io/posts/why-signatures-need-a-nonce/</link>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/why-signatures-need-a-nonce/</guid>
+      <description>API 요청에 HMAC 서명을 붙이면 내용 변조는 막힌다. 그런데 서명이 유효한 요청을 통째로 복사해 다시 보내면 그대로 통과한다. 서명과 논스가 각각 무엇을 막는지 갈라서 정리했다.</description>
+    </item>
+  </channel>
+</rss>

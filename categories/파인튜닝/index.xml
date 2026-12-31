@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>파인튜닝 on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/categories/%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D/</link>
+    <description>Recent content in 파인튜닝 on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/categories/%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>에폭을 더 돌려도 안 늘 때 — fine-tuning의 plateau와 약한 forgetting</title>
+      <link>https://yeomin01.github.io/posts/epoch-plateau-and-weak-forgetting/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/epoch-plateau-and-weak-forgetting/</guid>
+      <description>fine-tuning에서 에폭을 더 돌리면 늘 좋아질 것 같지만, 어느 지점에서 곡선은 멈추고 더 가면 살짝 나빠지기 시작한다. 학습 신호의 천장에 도달한 plateau와, 그 이후 미세하게 나타나는 약한 forgetting / 약한 과적합을 정리한다.</description>
+    </item>
+    <item>
+      <title>지시문으로 학습시키면 안 배운 일도 한다 — Instruction Tuning</title>
+      <link>https://yeomin01.github.io/posts/instruction-tuning/</link>
+      <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/instruction-tuning/</guid>
+      <description>라벨만 있는 데이터로 지도학습하는 대신, &amp;lsquo;무엇을 하라&amp;rsquo;는 지시문 형태로 학습시키면 학습하지 않은 task 에도 일반화한다. instruction tuning 의 배경 논문(FLAN, InstructGPT)과, 같은 데이터를 어떤 형식으로 학습시킬지에 대한 선택을 정리한다.</description>
+    </item>
+    <item>
+      <title>7B·10B 모델을 16GB GPU 한 장으로 파인튜닝하기 — LoRA / QLoRA</title>
+      <link>https://yeomin01.github.io/posts/lora-qlora-finetuning/</link>
+      <pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/lora-qlora-finetuning/</guid>
+      <description>수십억 파라미터 모델을 통째로 학습하려면 GPU 메모리부터 막힌다. LoRA 는 저랭크 행렬만 학습하고, QLoRA 는 4-bit 양자화를 더해 이 문제를 줄인다. 두 논문의 핵심과, rank 를 정할 때 고려한 capacity 문제를 정리한다.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>프롬프팅 on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/%ED%94%84%EB%A1%AC%ED%94%84%ED%8C%85/</link>
+    <description>Recent content in 프롬프팅 on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/%ED%94%84%EB%A1%AC%ED%94%84%ED%8C%85/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>답을 먼저 내면 모델이 끼워맞춘다 — Chain-of-Thought</title>
+      <link>https://yeomin01.github.io/posts/chain-of-thought-reasoning/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/chain-of-thought-reasoning/</guid>
+      <description>LLM 에게 어려운 문제를 직접 답하게 하면 종종 틀린다. 같은 문제에 &amp;lsquo;단계를 풀어서 생각하고 답해라&amp;rsquo;고 한 줄 추가하면 정답률이 눈에 띄게 오른다. autoregressive 모델이 왜 성급한 답에 약한지, Chain-of-Thought 가 그걸 어떻게 회피하는지, 그리고 프롬프팅에서 학습으로 이어진 흐름을 정리한다.</description>
+    </item>
+  </channel>
+</rss>

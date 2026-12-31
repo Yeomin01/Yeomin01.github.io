@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Plateau on ML Engineering Log</title>
+    <link>https://yeomin01.github.io/en/tags/plateau/</link>
+    <description>Recent content in Plateau on ML Engineering Log</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/en/tags/plateau/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>When More Epochs Stop Helping — The Plateau and Weak Forgetting in Fine-Tuning</title>
+      <link>https://yeomin01.github.io/en/posts/epoch-plateau-and-weak-forgetting/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/en/posts/epoch-plateau-and-weak-forgetting/</guid>
+      <description>In fine-tuning it feels like more epochs should always help, but at some point the curve stops, and past that it starts to get slightly worse. This post covers the plateau, where the ceiling of the training signal is reached, and the weak forgetting / weak overfitting that shows up faintly after it.</description>
+    </item>
+  </channel>
+</rss>

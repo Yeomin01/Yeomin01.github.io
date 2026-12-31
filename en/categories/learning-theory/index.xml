@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Learning Theory on ML Engineering Log</title>
+    <link>https://yeomin01.github.io/en/categories/learning-theory/</link>
+    <description>Recent content in Learning Theory on ML Engineering Log</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 12 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/en/categories/learning-theory/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Multi-Turn Attacks Are Not Caught by Looking at One Turn</title>
+      <link>https://yeomin01.github.io/en/posts/multi-turn-attack-detection-session-level/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/en/posts/multi-turn-attack-detection-session-level/</guid>
+      <description>A classifier that blocks prompt injection and jailbreaks usually judges one input at a time. But when an attack is spread over several turns, each individual turn looks harmless. This post lays out the point that the unit of detection has to match the unit of attack.</description>
+    </item>
+    <item>
+      <title>If the Answer Comes First, the Model Fits the Reasoning to It — Chain-of-Thought</title>
+      <link>https://yeomin01.github.io/en/posts/chain-of-thought-reasoning/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/en/posts/chain-of-thought-reasoning/</guid>
+      <description>Ask an LLM to answer a hard problem directly and it often gets it wrong. Add one line to the same problem, &amp;rsquo;think through the steps and then answer,&amp;rsquo; and accuracy rises noticeably. This post covers why autoregressive models are weak to hasty answers, how Chain-of-Thought sidesteps that, and the path that led from prompting to training.</description>
+    </item>
+    <item>
+      <title>Micro F1 and Macro F1 — Which One You Look at Changes the Decision</title>
+      <link>https://yeomin01.github.io/en/posts/micro-vs-macro-f1/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/en/posts/micro-vs-macro-f1/</guid>
+      <description>The F1 score comes up often when evaluating classification results, but in a multi-class problem with several classes it does not end at &amp;lsquo;one F1&amp;rsquo;. This post covers the two ways of combining F1 across classes (micro · macro) and how a weak class gets hidden when you look at only one of them.</description>
+    </item>
+    <item>
+      <title>Does It Catch Only What It Learned, or Also What It Was Never Taught — Generalization and Memorization</title>
+      <link>https://yeomin01.github.io/en/posts/generalization-vs-memorization/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/en/posts/generalization-vs-memorization/</guid>
+      <description>Unlike rule-based methods, which match only a predefined list exactly, an LLM has room to generalize to inputs it was not trained on. But whether that is always generalization or is memorization has to be told apart. Based on a memorization paper, this post lays out the boundary between the two.</description>
+    </item>
+    <item>
+      <title>Sequential Fine-Tuning of an LLM Degrades Its Earlier Abilities — Catastrophic Forgetting</title>
+      <link>https://yeomin01.github.io/en/posts/catastrophic-forgetting-llm/</link>
+      <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/en/posts/catastrophic-forgetting-llm/</guid>
+      <description>Split the data and fine-tune sequentially, and performance on earlier tasks drops while the model learns the new one. It is an old problem called catastrophic forgetting. This post covers the related papers and the mitigation methods (EWC, rehearsal).</description>
+    </item>
+  </channel>
+</rss>

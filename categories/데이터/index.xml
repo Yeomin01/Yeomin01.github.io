@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>데이터 on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/categories/%EB%8D%B0%EC%9D%B4%ED%84%B0/</link>
+    <description>Recent content in 데이터 on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Thu, 28 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/categories/%EB%8D%B0%EC%9D%B4%ED%84%B0/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>대규모 합성 데이터를 선별하는 3단계 파이프라인 — 기법 비교와 설계</title>
+      <link>https://yeomin01.github.io/posts/data-selection-pipeline/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/data-selection-pipeline/</guid>
+      <description>합성 데이터를 대량으로 만들면 중복·노이즈·분포 편향이 따라온다. 데이터 선별 기법(Sorscher, DEITA, Confident Learning 등)을 비교하고, 합성 데이터의 특성에 맞춘 3단계 선별 파이프라인을 설계한다. 아직 검증 전인 설계안이며, 테스트 후 결과를 추가할 예정이다.</description>
+    </item>
+    <item>
+      <title>데이터는 양보다 질 — LIMA, 그리고 epoch 으로 메울 수 없는 것</title>
+      <link>https://yeomin01.github.io/posts/data-quality-over-quantity/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/data-quality-over-quantity/</guid>
+      <description>성능이 안 나올 때 데이터를 더 넣거나 epoch 을 늘리는 것이 흔한 대응이다. 그러나 데이터에 없는 패턴은 반복 학습으로 만들어지지 않는다. LIMA 논문이 보여준 &amp;lsquo;양보다 질&amp;rsquo;, 그리고 직접 확인한 epoch 의 한계를 정리한다.</description>
+    </item>
+    <item>
+      <title>데이터를 줄여서 더 잘 학습하기 — Beyond Neural Scaling Laws 자세히 읽기</title>
+      <link>https://yeomin01.github.io/posts/data-pruning-scaling-laws/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/data-pruning-scaling-laws/</guid>
+      <description>데이터를 무작정 늘리면 성능은 power law 로, 즉 점점 느리게 오른다. Sorscher et al. (NeurIPS 2022)는 좋은 선별 기준이 있으면 이 한계를 깨고 exponential scaling 에 가까워질 수 있음을 이론과 실험으로 보였다. 100만 건 규모의 데이터를 다 쓰는 대신 효과 큰 부분집합을 고르려는 입장에서, 이 논문을 자세히 정리한다.</description>
+    </item>
+  </channel>
+</rss>

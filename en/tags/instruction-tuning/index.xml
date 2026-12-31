@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Instruction-Tuning on ML Engineering Log</title>
+    <link>https://yeomin01.github.io/en/tags/instruction-tuning/</link>
+    <description>Recent content in Instruction-Tuning on ML Engineering Log</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 27 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/en/tags/instruction-tuning/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Train on Instructions and the Model Does Tasks It Was Never Taught — Instruction Tuning</title>
+      <link>https://yeomin01.github.io/en/posts/instruction-tuning/</link>
+      <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/en/posts/instruction-tuning/</guid>
+      <description>Instead of supervised training on label-only data, train in the form of instructions that say &amp;lsquo;do this&amp;rsquo; and the model generalizes to tasks it was not trained on. This post covers the background papers for instruction tuning (FLAN, InstructGPT) and the choice of which format to train the same data in.</description>
+    </item>
+  </channel>
+</rss>

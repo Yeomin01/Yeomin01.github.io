@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>대기열 on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/%EB%8C%80%EA%B8%B0%EC%97%B4/</link>
+    <description>Recent content in 대기열 on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Tue, 27 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/%EB%8C%80%EA%B8%B0%EC%97%B4/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>부하 테스트에서 재는 것 — TPS, 지연 백분위, 리틀의 법칙, 램업</title>
+      <link>https://yeomin01.github.io/posts/what-a-load-test-measures/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/what-a-load-test-measures/</guid>
+      <description>부하 테스트 결과표에는 TPS와 응답 시간이 나란히 적히지만 둘은 따로 움직이지 않는다. 처리량과 지연과 동시 요청 수를 묶는 리틀의 법칙, 사용률이 오를수록 지연이 꺾여 오르는 이유, 평균 대신 백분위를 보는 이유, 램업을 두는 이유, 닫힌 부하 생성기가 지연을 작게 재는 문제, 목표 TPS를 정하는 방법을 정리했다.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>임계값 on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/%EC%9E%84%EA%B3%84%EA%B0%92/</link>
+    <description>Recent content in 임계값 on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Tue, 27 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/%EC%9E%84%EA%B3%84%EA%B0%92/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>확률이 말한 만큼 맞는가 — 모델 캘리브레이션 정리</title>
+      <link>https://yeomin01.github.io/posts/does-the-probability-mean-what-it-says/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/does-the-probability-mean-what-it-says/</guid>
+      <description>모델이 &amp;lsquo;80%&amp;lsquo;라고 한 것들 중 실제로 80%가 맞으면 그 모델은 잘 보정돼 있다. 정확도와 캘리브레이션의 차이, 신뢰도 그림과 ECE·MCE·NLL·Brier, 온도 스케일링·플랫 스케일링·등위 회귀와 학습 중 기법을 정리하고, 운영에서 보정이 깨지는 세 경우(데이터 분포 변화, 양성 비율 변화, 모델 변환)를 움직이는 그림과 함께 봤다.</description>
+    </item>
+  </channel>
+</rss>

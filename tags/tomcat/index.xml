@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tomcat on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/tomcat/</link>
+    <description>Recent content in Tomcat on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Thu, 22 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/tomcat/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>코어에 올라가는 건 스레드다 — Tomcat·Uvicorn·Nginx 정리</title>
+      <link>https://yeomin01.github.io/posts/threads-run-on-cores-not-processes/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/posts/threads-run-on-cores-not-processes/</guid>
+      <description>Java와 Python 웹 서버 구조를 비교하면 &amp;lsquo;프로세스 하나는 코어 하나에서 돈다&amp;rsquo;, &amp;lsquo;Uvicorn은 스레드가 하나라 꼼짝없이 기다린다&amp;rsquo; 같은 설명을 자주 만난다. 둘 다 반만 맞다. 코어에 올라가는 단위가 스레드라는 데서 출발해, Tomcat·Uvicorn·Nginx가 동시성과 병렬성을 각각 어떻게 얻는지 정리했다.</description>
+    </item>
+  </channel>
+</rss>

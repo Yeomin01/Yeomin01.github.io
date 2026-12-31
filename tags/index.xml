@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tags on ML 엔지니어링 로그</title>
+    <link>https://yeomin01.github.io/tags/</link>
+    <description>Recent content in Tags on ML 엔지니어링 로그</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Tue, 10 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yeomin01.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Asyncio</title>
+      <link>https://yeomin01.github.io/tags/asyncio/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/asyncio/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Batching</title>
+      <link>https://yeomin01.github.io/tags/batching/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/batching/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>BERT</title>
+      <link>https://yeomin01.github.io/tags/bert/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/bert/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CRF</title>
+      <link>https://yeomin01.github.io/tags/crf/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/crf/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Design</title>
+      <link>https://yeomin01.github.io/tags/design/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/design/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GRPC</title>
+      <link>https://yeomin01.github.io/tags/grpc/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/grpc/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MLOps</title>
+      <link>https://yeomin01.github.io/tags/mlops/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/mlops/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>NER</title>
+      <link>https://yeomin01.github.io/tags/ner/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/ner/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Protobuf</title>
+      <link>https://yeomin01.github.io/tags/protobuf/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/protobuf/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>REST</title>
+      <link>https://yeomin01.github.io/tags/rest/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/rest/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sequence-Labeling</title>
+      <link>https://yeomin01.github.io/tags/sequence-labeling/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/sequence-labeling/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Serving</title>
+      <link>https://yeomin01.github.io/tags/serving/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/serving/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Throughput</title>
+      <link>https://yeomin01.github.io/tags/throughput/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/throughput/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ECE</title>
+      <link>https://yeomin01.github.io/tags/ece/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/ece/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>JMeter</title>
+      <link>https://yeomin01.github.io/tags/jmeter/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/jmeter/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>K6</title>
+      <link>https://yeomin01.github.io/tags/k6/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/k6/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>TPS</title>
+      <link>https://yeomin01.github.io/tags/tps/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/tps/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>대기열</title>
+      <link>https://yeomin01.github.io/tags/%EB%8C%80%EA%B8%B0%EC%97%B4/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%8C%80%EA%B8%B0%EC%97%B4/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>등위회귀</title>
+      <link>https://yeomin01.github.io/tags/%EB%93%B1%EC%9C%84%ED%9A%8C%EA%B7%80/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%93%B1%EC%9C%84%ED%9A%8C%EA%B7%80/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>램업</title>
+      <link>https://yeomin01.github.io/tags/%EB%9E%A8%EC%97%85/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%9E%A8%EC%97%85/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>리틀의법칙</title>
+      <link>https://yeomin01.github.io/tags/%EB%A6%AC%ED%8B%80%EC%9D%98%EB%B2%95%EC%B9%99/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%A6%AC%ED%8B%80%EC%9D%98%EB%B2%95%EC%B9%99/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>백분위</title>
+      <link>https://yeomin01.github.io/tags/%EB%B0%B1%EB%B6%84%EC%9C%84/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%B0%B1%EB%B6%84%EC%9C%84/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>부하테스트</title>
+      <link>https://yeomin01.github.io/tags/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>분포변화</title>
+      <link>https://yeomin01.github.io/tags/%EB%B6%84%ED%8F%AC%EB%B3%80%ED%99%94/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%B6%84%ED%8F%AC%EB%B3%80%ED%99%94/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>신뢰도그림</title>
+      <link>https://yeomin01.github.io/tags/%EC%8B%A0%EB%A2%B0%EB%8F%84%EA%B7%B8%EB%A6%BC/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%8B%A0%EB%A2%B0%EB%8F%84%EA%B7%B8%EB%A6%BC/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>온도스케일링</title>
+      <link>https://yeomin01.github.io/tags/%EC%98%A8%EB%8F%84%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%A7%81/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%98%A8%EB%8F%84%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%A7%81/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>임계값</title>
+      <link>https://yeomin01.github.io/tags/%EC%9E%84%EA%B3%84%EA%B0%92/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%9E%84%EA%B3%84%EA%B0%92/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>지연</title>
+      <link>https://yeomin01.github.io/tags/%EC%A7%80%EC%97%B0/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%A7%80%EC%97%B0/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>캘리브레이션</title>
+      <link>https://yeomin01.github.io/tags/%EC%BA%98%EB%A6%AC%EB%B8%8C%EB%A0%88%EC%9D%B4%EC%85%98/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%BA%98%EB%A6%AC%EB%B8%8C%EB%A0%88%EC%9D%B4%EC%85%98/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>플랫스케일링</title>
+      <link>https://yeomin01.github.io/tags/%ED%94%8C%EB%9E%AB%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%A7%81/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%ED%94%8C%EB%9E%AB%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%A7%81/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GIL</title>
+      <link>https://yeomin01.github.io/tags/gil/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/gil/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Nginx</title>
+      <link>https://yeomin01.github.io/tags/nginx/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/nginx/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tomcat</title>
+      <link>https://yeomin01.github.io/tags/tomcat/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/tomcat/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Uvicorn</title>
+      <link>https://yeomin01.github.io/tags/uvicorn/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/uvicorn/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>동시성</title>
+      <link>https://yeomin01.github.io/tags/%EB%8F%99%EC%8B%9C%EC%84%B1/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%8F%99%EC%8B%9C%EC%84%B1/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>병렬성</title>
+      <link>https://yeomin01.github.io/tags/%EB%B3%91%EB%A0%AC%EC%84%B1/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%B3%91%EB%A0%AC%EC%84%B1/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>서빙</title>
+      <link>https://yeomin01.github.io/tags/%EC%84%9C%EB%B9%99/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%84%9C%EB%B9%99/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>스레드</title>
+      <link>https://yeomin01.github.io/tags/%EC%8A%A4%EB%A0%88%EB%93%9C/</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%8A%A4%EB%A0%88%EB%93%9C/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>API보안</title>
+      <link>https://yeomin01.github.io/tags/api%EB%B3%B4%EC%95%88/</link>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/api%EB%B3%B4%EC%95%88/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>HMAC</title>
+      <link>https://yeomin01.github.io/tags/hmac/</link>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/hmac/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>게이트웨이</title>
+      <link>https://yeomin01.github.io/tags/%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4/</link>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>인증</title>
+      <link>https://yeomin01.github.io/tags/%EC%9D%B8%EC%A6%9D/</link>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%9D%B8%EC%A6%9D/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>재전송공격</title>
+      <link>https://yeomin01.github.io/tags/%EC%9E%AC%EC%A0%84%EC%86%A1%EA%B3%B5%EA%B2%A9/</link>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%9E%AC%EC%A0%84%EC%86%A1%EA%B3%B5%EA%B2%A9/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Guardrail</title>
+      <link>https://yeomin01.github.io/tags/guardrail/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/guardrail/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jailbreak</title>
+      <link>https://yeomin01.github.io/tags/jailbreak/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/jailbreak/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LLM</title>
+      <link>https://yeomin01.github.io/tags/llm/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/llm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>가드레일</title>
+      <link>https://yeomin01.github.io/tags/%EA%B0%80%EB%93%9C%EB%A0%88%EC%9D%BC/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EA%B0%80%EB%93%9C%EB%A0%88%EC%9D%BC/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>논문리뷰</title>
+      <link>https://yeomin01.github.io/tags/%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%B7%B0/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>멀티턴</title>
+      <link>https://yeomin01.github.io/tags/%EB%A9%80%ED%8B%B0%ED%84%B4/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%A9%80%ED%8B%B0%ED%84%B4/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>보안</title>
+      <link>https://yeomin01.github.io/tags/%EB%B3%B4%EC%95%88/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%B3%B4%EC%95%88/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>탈옥</title>
+      <link>https://yeomin01.github.io/tags/%ED%83%88%EC%98%A5/</link>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%ED%83%88%EC%98%A5/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Classification</title>
+      <link>https://yeomin01.github.io/tags/classification/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/classification/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CoT</title>
+      <link>https://yeomin01.github.io/tags/cot/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/cot/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Epoch</title>
+      <link>https://yeomin01.github.io/tags/epoch/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/epoch/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>F1</title>
+      <link>https://yeomin01.github.io/tags/f1/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/f1/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Forgetting</title>
+      <link>https://yeomin01.github.io/tags/forgetting/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/forgetting/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Metric</title>
+      <link>https://yeomin01.github.io/tags/metric/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/metric/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Plateau</title>
+      <link>https://yeomin01.github.io/tags/plateau/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/plateau/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>QLoRA</title>
+      <link>https://yeomin01.github.io/tags/qlora/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/qlora/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Reasoning</title>
+      <link>https://yeomin01.github.io/tags/reasoning/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/reasoning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>파인튜닝</title>
+      <link>https://yeomin01.github.io/tags/%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>평가</title>
+      <link>https://yeomin01.github.io/tags/%ED%8F%89%EA%B0%80/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%ED%8F%89%EA%B0%80/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>프롬프팅</title>
+      <link>https://yeomin01.github.io/tags/%ED%94%84%EB%A1%AC%ED%94%84%ED%8C%85/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%ED%94%84%EB%A1%AC%ED%94%84%ED%8C%85/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bash</title>
+      <link>https://yeomin01.github.io/tags/bash/</link>
+      <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/bash/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GPU</title>
+      <link>https://yeomin01.github.io/tags/gpu/</link>
+      <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/gpu/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>추론</title>
+      <link>https://yeomin01.github.io/tags/%EC%B6%94%EB%A1%A0/</link>
+      <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%B6%94%EB%A1%A0/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>트러블슈팅</title>
+      <link>https://yeomin01.github.io/tags/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85/</link>
+      <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Data-Pruning</title>
+      <link>https://yeomin01.github.io/tags/data-pruning/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/data-pruning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Data-Selection</title>
+      <link>https://yeomin01.github.io/tags/data-selection/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/data-selection/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LIMA</title>
+      <link>https://yeomin01.github.io/tags/lima/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/lima/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Memorization</title>
+      <link>https://yeomin01.github.io/tags/memorization/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/memorization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Scaling-Law</title>
+      <link>https://yeomin01.github.io/tags/scaling-law/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/scaling-law/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>데이터선별</title>
+      <link>https://yeomin01.github.io/tags/%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%A0%EB%B3%84/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%A0%EB%B3%84/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>데이터품질</title>
+      <link>https://yeomin01.github.io/tags/%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%92%88%EC%A7%88/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%92%88%EC%A7%88/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>일반화</title>
+      <link>https://yeomin01.github.io/tags/%EC%9D%BC%EB%B0%98%ED%99%94/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%EC%9D%BC%EB%B0%98%ED%99%94/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>합성데이터</title>
+      <link>https://yeomin01.github.io/tags/%ED%95%A9%EC%84%B1%EB%8D%B0%EC%9D%B4%ED%84%B0/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%ED%95%A9%EC%84%B1%EB%8D%B0%EC%9D%B4%ED%84%B0/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>효율</title>
+      <link>https://yeomin01.github.io/tags/%ED%9A%A8%EC%9C%A8/</link>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/%ED%9A%A8%EC%9C%A8/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Instruction-Tuning</title>
+      <link>https://yeomin01.github.io/tags/instruction-tuning/</link>
+      <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/instruction-tuning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Catastrophic-Forgetting</title>
+      <link>https://yeomin01.github.io/tags/catastrophic-forgetting/</link>
+      <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/catastrophic-forgetting/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Continual-Learning</title>
+      <link>https://yeomin01.github.io/tags/continual-learning/</link>
+      <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/continual-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LoRA</title>
+      <link>https://yeomin01.github.io/tags/lora/</link>
+      <pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/lora/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PEFT</title>
+      <link>https://yeomin01.github.io/tags/peft/</link>
+      <pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://yeomin01.github.io/tags/peft/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
